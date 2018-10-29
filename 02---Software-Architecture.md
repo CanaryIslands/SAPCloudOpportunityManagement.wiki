@@ -307,4 +307,4 @@ This package contain the serlvet implementation of the web service.
 
 _OppMngmtServlet_
 
-This class is illustrated in [SAP Cloud Opportunity Management Java Application](https://github.com/CanaryIslands/SAPCloudOpportunityManagement/wiki/SAP-Cloud-Opportunity-Management-Java-Application)
+This class is illustrated in [SAP Cloud Opportunity Management Java Application](https://github.com/CanaryIslands/SAPCloudOpportunityManagement/wiki/01-SAP-Cloud-Opportunity-Management-Java-Application)
